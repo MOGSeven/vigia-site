@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vigia: jogos, mods e desempenho no Windows</title>
+<meta name="description" content="Aplicativo independente para Windows que organiza jogos, mods e medição de desempenho.">
+<style>
+  :root { --mat: #101e22; --surface: #18262b; --line: #2c454b; --text: #e8eeec; --soft: #a9babb; --tape: #f3b92a; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--mat); color: var(--text); font: 1rem/1.6 "Segoe UI", system-ui, sans-serif; }
+  main { max-width: 44rem; margin: 0 auto; padding: 3.5rem 1.25rem 4rem; }
+  header { display: flex; align-items: center; gap: 1.1rem; }
+  header svg { width: 72px; height: 72px; flex: none; }
+  h1 { font: 600 2.5rem/1.1 Bahnschrift, "Segoe UI", sans-serif; margin: 0; }
+  h2 { font: 600 1.35rem/1.3 Bahnschrift, "Segoe UI", sans-serif; margin: 2.4rem 0 .5rem; }
+  p, ul { margin: 0 0 1rem; }
+  li { margin-bottom: .35rem; }
+  header p { margin: .3rem 0 0; color: var(--soft); }
+  .ruler { height: 12px; margin: 1.6rem 0 1.8rem; background:
+    repeating-linear-gradient(90deg, var(--tape) 0 2px, transparent 2px 50px) 0 0 / 100% 12px no-repeat,
+    repeating-linear-gradient(90deg, var(--line) 0 1px, transparent 1px 10px) 0 0 / 100% 7px no-repeat; }
+  .notice { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 1rem 1.2rem; margin-top: 2.4rem; }
+  .notice p:last-child { margin: 0; }
+  a { color: var(--tape); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <svg viewBox="0 0 64 64" role="img" aria-label="Ícone do Vigia">
+      <rect x="1" y="1" width="62" height="62" rx="13" fill="#18262b" stroke="#2c454b" stroke-width="2"/>
+      <path d="M13 21 32 51 51 21" fill="none" stroke="#f3b92a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="32" cy="17" r="6" fill="#e8eeec"/>
+    </svg>
+    <div>
+      <h1>Vigia</h1>
+      <p>Jogos, mods e desempenho no Windows</p>
+    </div>
+  </header>
+  <div class="ruler" aria-hidden="true"></div>
+
+  <p>O Vigia é um aplicativo independente para Windows, em desenvolvimento. Ele reúne os jogos instalados, organiza mods com volta segura e mostra o desempenho do computador durante a partida.</p>
+
+  <h2>Para quem joga Minecraft</h2>
+  <ul>
+    <li>Monta instâncias com Fabric, Quilt, Forge e NeoForge.</li>
+    <li>Instala modpacks do Modrinth e do CurseForge e aponta incompatibilidades antes de abrir o jogo.</li>
+    <li>Não distribui o jogo nem altera a verificação da conta. É preciso ter uma cópia original.</li>
+  </ul>
+
+  <h2>Contas e privacidade</h2>
+  <p>O Vigia não tem cadastro, não coleta uso e não envia dados sobre você. O login com a Microsoft, quando disponível, será feito na página da própria Microsoft. O Vigia nunca verá a sua senha, e a sessão ficará cifrada no seu computador.</p>
+
+  <h2>In English</h2>
+  <p>Vigia is an independent Windows app, in development, that organizes installed games, manages mods with safe rollback and shows performance while you play. It never redistributes game files and never bypasses account or ownership checks. Microsoft sign-in, when available, will happen on Microsoft's own page, and the session will stay encrypted on the player's computer.</p>
+
+  <h2>Contato</h2>
+  <p>O Vigia é mantido por MOGSeven. Escreva pela <a href="https://github.com/MOGSeven/vigia-site/issues">página de mensagens do projeto</a>. <span lang="en">Vigia is maintained by MOGSeven; use the same link to get in touch.</span></p>
+
+  <div class="notice">
+    <p>NÃO É UM PRODUTO OFICIAL DO MINECRAFT. NÃO APROVADO NEM ASSOCIADO À MOJANG OU À MICROSOFT.</p>
+    <p lang="en">NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</p>
+  </div>
+</main>
+</body>
+</html>
