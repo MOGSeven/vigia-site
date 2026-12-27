@@ -1,20 +1,19 @@
 {
   "format": 1,
   "channel": "estavel",
-  "issued": 1798413658,
-  "expires": 1803597658,
+  "issued": 1798415273,
+  "expires": 1803599273,
   "releases": [
     {
-      "version": "0.2.4",
+      "version": "0.2.5",
       "arch": "x64",
-      "url": "https://mogseven.github.io/vigia-site/atualizacoes/pacotes/vigia-0.2.4-x64.pacote",
-      "size": 16808700,
-      "sha256": "bdd265204f4990ddb961227abf659f58202de19c358fb06e554f78a47d2c0296",
+      "url": "https://mogseven.github.io/vigia-site/atualizacoes/pacotes/vigia-0.2.5-x64.pacote",
+      "size": 16832600,
+      "sha256": "d393a86b0a83c6f3820716ca84fbc0e37dff04519102bb7b36a58add8901fc43",
       "notes": [
-        "Mods abre nos seus jogos, com os favoritos em cima e o catálogo embaixo.",
-        "Instala mods no Cyberpunk 2077, com perfis, e diz qual peça falta.",
-        "Galeria de listas do Wabbajack, com busca e filtro por jogo.",
-        "Voltar e avançar no alto da janela, e rolagem com a bolinha do mouse."
+        "O Vigia monta listas do Wabbajack: baixa os mods que faltam e prepara a pasta.",
+        "Direto com conta Premium do Nexus Mods; com a gratuita, página por página, no arquivo certo.",
+        "Listas que refazem texturas ainda precisam do Wabbajack, e a tela diz quais são."
       ],
       "date": ""
     }
