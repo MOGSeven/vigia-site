@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "channel": "estavel",
+  "issued": 1798370399,
+  "expires": 1803554399,
+  "releases": [
+    {
+      "version": "0.2.1",
+      "arch": "x64",
+      "url": "https://mogseven.github.io/vigia-site/atualizacoes/pacotes/vigia-0.2.1-x64.pacote",
+      "size": 16670300,
+      "sha256": "7dfc008d29f3848eee5021c4e394fc048445ed40fc23bd5ad6ac62936a6c2a0f",
+      "notes": [
+        "Primeira atualização pela setinha: a partir daqui, as versões novas chegam sozinhas.",
+        "As partidas de antes da 0.2.0 voltam a mostrar o FPS médio.",
+        "Números grandes ganham ponto, como em 962.034 mods.",
+        "No alto da página do jogo, o texto se lê melhor por cima da arte."
+      ],
+      "date": ""
+    }
+  ]
+}
