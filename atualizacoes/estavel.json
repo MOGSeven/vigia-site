@@ -1,20 +1,20 @@
 {
   "format": 1,
   "channel": "estavel",
-  "issued": 1798370399,
-  "expires": 1803554399,
+  "issued": 1798374025,
+  "expires": 1803558025,
   "releases": [
     {
-      "version": "0.2.1",
+      "version": "0.2.2",
       "arch": "x64",
-      "url": "https://mogseven.github.io/vigia-site/atualizacoes/pacotes/vigia-0.2.1-x64.pacote",
-      "size": 16670300,
-      "sha256": "7dfc008d29f3848eee5021c4e394fc048445ed40fc23bd5ad6ac62936a6c2a0f",
+      "url": "https://mogseven.github.io/vigia-site/atualizacoes/pacotes/vigia-0.2.2-x64.pacote",
+      "size": 16670576,
+      "sha256": "a730c36d1a776a02bd27c8e9cc71936c9b968700acf81f8931b27c8410d1ab9e",
       "notes": [
-        "Primeira atualização pela setinha: a partir daqui, as versões novas chegam sozinhas.",
-        "As partidas de antes da 0.2.0 voltam a mostrar o FPS médio.",
-        "Números grandes ganham ponto, como em 962.034 mods.",
-        "No alto da página do jogo, o texto se lê melhor por cima da arte."
+        "Detalhe da pele com a régua certa, de 0% a 100%.",
+        "Exposição automática do DLSS 5 com mais detalhe e dois ajustes novos, que valem na hora.",
+        "Imagem pronta, em teste: aplica o DLSS 5 também nos menus e legendas.",
+        "Estilos explicados como são, e Discreto agora é metade do efeito."
       ],
       "date": ""
     }
