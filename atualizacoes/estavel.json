@@ -1,20 +1,20 @@
 {
   "format": 1,
   "channel": "estavel",
-  "issued": 1798393546,
-  "expires": 1803577546,
+  "issued": 1798413658,
+  "expires": 1803597658,
   "releases": [
     {
-      "version": "0.2.3",
+      "version": "0.2.4",
       "arch": "x64",
-      "url": "https://mogseven.github.io/vigia-site/atualizacoes/pacotes/vigia-0.2.3-x64.pacote",
-      "size": 16696628,
-      "sha256": "26ab99165f6d58447d67d0399b4e156402e1da92af3f15ed4061e549476e183e",
+      "url": "https://mogseven.github.io/vigia-site/atualizacoes/pacotes/vigia-0.2.4-x64.pacote",
+      "size": 16808700,
+      "sha256": "bdd265204f4990ddb961227abf659f58202de19c358fb06e554f78a47d2c0296",
       "notes": [
-        "Jogos instalados entram sozinhos na biblioteca, e os desinstalados saem. Os perfis e as horas ficam guardados.",
-        "Botão Atualizar na Biblioteca, para procurar os jogos na hora.",
-        "Capa oficial do Minecraft e dos jogos do Xbox.",
-        "Escolher outro jogo, em Mods, agora mostra as capas dos jogos."
+        "Mods abre nos seus jogos, com os favoritos em cima e o catálogo embaixo.",
+        "Instala mods no Cyberpunk 2077, com perfis, e diz qual peça falta.",
+        "Galeria de listas do Wabbajack, com busca e filtro por jogo.",
+        "Voltar e avançar no alto da janela, e rolagem com a bolinha do mouse."
       ],
       "date": ""
     }
