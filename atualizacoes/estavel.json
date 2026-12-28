@@ -1,18 +1,18 @@
 {
   "format": 1,
   "channel": "estavel",
-  "issued": 1798415273,
-  "expires": 1803599273,
+  "issued": 1798416118,
+  "expires": 1803600118,
   "releases": [
     {
-      "version": "0.2.5",
+      "version": "0.2.6",
       "arch": "x64",
-      "url": "https://mogseven.github.io/vigia-site/atualizacoes/pacotes/vigia-0.2.5-x64.pacote",
-      "size": 16832600,
-      "sha256": "d393a86b0a83c6f3820716ca84fbc0e37dff04519102bb7b36a58add8901fc43",
+      "url": "https://mogseven.github.io/vigia-site/atualizacoes/pacotes/vigia-0.2.6-x64.pacote",
+      "size": 16832752,
+      "sha256": "dd06cd906df70174ff15f6795701355d5fe0655955ea29ed485b33dbf1f9b2d2",
       "notes": [
+        "Colar funciona: as chaves dos sites entram com Ctrl+V ou pelo botão Colar.",
         "O Vigia monta listas do Wabbajack: baixa os mods que faltam e prepara a pasta.",
-        "Direto com conta Premium do Nexus Mods; com a gratuita, página por página, no arquivo certo.",
         "Listas que refazem texturas ainda precisam do Wabbajack, e a tela diz quais são."
       ],
       "date": ""
