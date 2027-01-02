@@ -1,22 +1,18 @@
 {
   "format": 1,
   "channel": "estavel",
-  "issued": 1798893529,
-  "expires": 1804077529,
+  "issued": 1798896273,
+  "expires": 1804080273,
   "releases": [
     {
-      "version": "0.2.8",
+      "version": "0.2.9",
       "arch": "x64",
-      "url": "https://mogseven.github.io/vigia-site/atualizacoes/pacotes/vigia-0.2.8-x64.pacote",
-      "size": 17420524,
-      "sha256": "4d54bde0c58f86b359079f07452fa055dd76b0d9b999f8ac759c565a0267ebe3",
+      "url": "https://mogseven.github.io/vigia-site/atualizacoes/pacotes/vigia-0.2.9-x64.pacote",
+      "size": 17436108,
+      "sha256": "1f255d5767c4e1d78126f373c2e3e8e6eb75261cdf463f78b1e8223e151a335f",
       "notes": [
-        "Tela Downloads: pausar, continuar, limitar a velocidade e ver tudo o que baixa. Se a internet cair ou o Vigia fechar, continua de onde parou.",
-        "Conta Premium do Nexus Mods baixa direto, vários arquivos ao mesmo tempo, sem abrir página.",
-        "Listas do Wabbajack baixam de todos os sites, inclusive MEGA, Google Drive, Patreon e LoversLab.",
-        "Botão direito em todo lugar: capas, perfis, mods, textos, abas e janela.",
-        "Neural Rendering em um botão e em mais jogos. Experimental.",
-        "Painéis em jogos de tela cheia exclusiva, Skyrim pronto para mods em um clique e exportação de modpack escolhendo as pastas."
+        "Painéis, central e FPS aparecem nos jogos feitos na Unreal, como o Subnautica 2.",
+        "Se o Vigia errar o programa de um jogo, dá para apontar o certo no menu do jogo."
       ],
       "date": ""
     }
