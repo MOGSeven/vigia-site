@@ -1,18 +1,20 @@
 {
   "format": 1,
   "channel": "estavel",
-  "issued": 1798896273,
-  "expires": 1804080273,
+  "issued": 1798899713,
+  "expires": 1804083713,
   "releases": [
     {
-      "version": "0.2.9",
+      "version": "0.2.10",
       "arch": "x64",
-      "url": "https://mogseven.github.io/vigia-site/atualizacoes/pacotes/vigia-0.2.9-x64.pacote",
-      "size": 17436108,
-      "sha256": "1f255d5767c4e1d78126f373c2e3e8e6eb75261cdf463f78b1e8223e151a335f",
+      "url": "https://mogseven.github.io/vigia-site/atualizacoes/pacotes/vigia-0.2.10-x64.pacote",
+      "size": 17438897,
+      "sha256": "bd144836683e88b2e6c5fcf693a89b33e67f6984f21456e01626cf851140749c",
       "notes": [
-        "Painéis, central e FPS aparecem nos jogos feitos na Unreal, como o Subnautica 2.",
-        "Se o Vigia errar o programa de um jogo, dá para apontar o certo no menu do jogo."
+        "Textos nítidos nos jogos com o DLSS por fora, como o Skyrim. Abra o jogo pelo Vigia para valer.",
+        "Alt+V abre a central também nos jogos que tomam o teclado só para si.",
+        "O aviso \"não carregou o complemento\" não aparece mais quando está tudo funcionando.",
+        "O registro de imagem das últimas partidas fica guardado, para achar falhas que só acontecem às vezes."
       ],
       "date": ""
     }
