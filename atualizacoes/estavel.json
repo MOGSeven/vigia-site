@@ -1,19 +1,22 @@
 {
   "format": 1,
   "channel": "estavel",
-  "issued": 1798418815,
-  "expires": 1803602815,
+  "issued": 1798893529,
+  "expires": 1804077529,
   "releases": [
     {
-      "version": "0.2.7",
+      "version": "0.2.8",
       "arch": "x64",
-      "url": "https://mogseven.github.io/vigia-site/atualizacoes/pacotes/vigia-0.2.7-x64.pacote",
-      "size": 16888300,
-      "sha256": "832dcce7c7bf59044525069ef3454995b36b030b0b305c78edc9c3e30f93fa18",
+      "url": "https://mogseven.github.io/vigia-site/atualizacoes/pacotes/vigia-0.2.8-x64.pacote",
+      "size": 17420524,
+      "sha256": "4d54bde0c58f86b359079f07452fa055dd76b0d9b999f8ac759c565a0267ebe3",
       "notes": [
-        "Modpacks do CurseForge: o Vigia abre a página do que só sai pelo site e instala o que chega.",
-        "Fim dos avisos falsos em perfis NeoForge, como o All the Mods 10.",
-        "Ctrl+C funciona com o texto selecionado em qualquer tela."
+        "Tela Downloads: pausar, continuar, limitar a velocidade e ver tudo o que baixa. Se a internet cair ou o Vigia fechar, continua de onde parou.",
+        "Conta Premium do Nexus Mods baixa direto, vários arquivos ao mesmo tempo, sem abrir página.",
+        "Listas do Wabbajack baixam de todos os sites, inclusive MEGA, Google Drive, Patreon e LoversLab.",
+        "Botão direito em todo lugar: capas, perfis, mods, textos, abas e janela.",
+        "Neural Rendering em um botão e em mais jogos. Experimental.",
+        "Painéis em jogos de tela cheia exclusiva, Skyrim pronto para mods em um clique e exportação de modpack escolhendo as pastas."
       ],
       "date": ""
     }
